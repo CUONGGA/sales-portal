@@ -1,0 +1,64 @@
+@import 'frappe-ui/style.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* disable webkit tap highlight color */
+body {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:root {
+  --sidebar-width: 220px;
+}
+
+/* Avoid default link/active styles on sidebar brand */
+aside .sidebar-brand.router-link-active,
+aside .sidebar-brand.router-link-exact-active {
+  background-color: transparent;
+  color: inherit;
+}
+
+/* Desk-like toast look (light surface, subtle border/shadow). */
+.toast-root-animatable {
+  background: #ffffff !important;
+  border: 1px solid #d1d8dd !important;
+  border-left: 3px solid #5e64ff !important;
+  box-shadow: 0 8px 24px rgba(16, 24, 40, 0.12) !important;
+}
+
+.toast-root-animatable [data-slot='toast-description'],
+.toast-root-animatable .text-p-sm {
+  color: #1f272e !important;
+}
+
+.toast-root-animatable [aria-label='Close'] {
+  color: #667085 !important;
+}
+
+/* Desk-like thin scrollbar */
+.desk-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #c3cbd4 transparent;
+}
+
+.desk-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.desk-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.desk-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #c3cbd4;
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+.desk-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: #aeb8c3;
+}
